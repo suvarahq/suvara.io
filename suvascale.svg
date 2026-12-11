@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>suvascale</title>
+  <path fill="#07504d" d="M8 53V38a5 5 0 0 1 5-5h8v-8a5 5 0 0 1 5-5h9v-8a5 5 0 0 1 5-5h15L12 53a2.4 2.4 0 0 1-4 0Z"/>
+  <path fill="#168078" d="M24 55 55 22v12L36 55Z"/>
+  <circle cx="51" cy="50" r="6" fill="#f5ae25"/>
+</svg>

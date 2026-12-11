@@ -33,10 +33,7 @@ article:nth-child(3) { background:#e7eff0 }
 h3 { font-size:26px; margin:18px 0 0; letter-spacing:-1px }
 article a,small { display:block; margin-top:16px }
 .glyph { height:38px; font-size:38px; line-height:1 }
-.voice { display:flex; gap:4px; align-items:center }
-.voice i { width:4px; height:14px; background:currentColor; border-radius:4px }
-.voice i:nth-child(even) { height:24px }
-.voice i:nth-child(3) { height:34px }
+.product-mark { display:block }
 footer { border-top:1px solid var(--line); border-bottom:0 }
 footer span { font-size:24px; letter-spacing:-1px }
 @media(max-width:740px) { .hero,.cards { grid-template-columns:1fr } .hero { gap:32px } .landscape { aspect-ratio:1.65 } nav { gap:16px } article { padding:24px } }
