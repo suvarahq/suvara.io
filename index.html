@@ -1,16 +1,53 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Suvara — Making every day better</title>
-<meta name="description" content="Meet the Suvara family of products for cloud engineering, customer conversations and financial management.">
-<link rel="canonical" href="https://suvara.io/"><link rel="icon" href="sunrise.svg"><link rel="stylesheet" href="style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf7ee">
+  <title>Suvara — Making every day better</title>
+  <meta name="description" content="Meet Suvara’s flagship products for cloud engineering, customer conversations and financial management.">
+  <link rel="canonical" href="https://suvara.io/">
+  <link rel="icon" href="sunrise.svg">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body><header><a class="brand" href="./" aria-label="Suvara home"><img src="sunrise.svg" alt="">suvāra</a><nav aria-label="Main"><a href="#products">Products</a><a href="https://github.com/suvarahq">GitHub ↗</a></nav></header>
-<main><section class="hero"><div><h1>Making every<br>day <em>better.</em></h1><p>We build software for the people who ship applications, serve customers and keep businesses running.</p><a class="button" href="#products">Explore our products <span>↓</span></a></div>
-<div class="landscape" aria-hidden="true"><div class="orbit"></div><img src="sunrise.svg" alt=""><div class="hill far"></div><div class="hill near"></div></div></section>
-<section id="products"><h2>Our flagship products</h2><div class="cards">
-<article><div class="glyph" aria-hidden="true">☁</div><h3>suvacloud</h3><small>Upcoming</small><p>A platform for engineering teams to build, provision and ship applications in their own cloud.</p><small>SuvaStack · SuvaInfra · SuvaShip</small><a href="https://github.com/suvacloud">Explore on GitHub ↗</a></article>
-<article><img class="product-mark" src="suvascale.svg" width="38" height="38" alt=""><h3>suvascale</h3><small>In progress</small><p>AI agents for service businesses to answer enquiries, follow up with leads and help customers book their next visit.</p></article>
-<article><div class="glyph book" aria-hidden="true">▥</div><h3>suvabook</h3><small>Upcoming</small><p>Financial management software for business owners who want a clearer view of their books.</p></article>
-</div></section></main><footer><span>suvāra</span><a href="https://github.com/suvarahq">Suvara on GitHub ↗</a></footer></body></html>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="wrap">
+    <a class="brand" href="./" aria-label="Suvara home"><img src="sunrise.svg" alt="">suvāra</a>
+    <nav aria-label="Main"><a href="#products">Products</a><a href="https://github.com/suvarahq">GitHub ↗</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <canvas id="dawn" aria-hidden="true"></canvas>
+      <div class="wrap hero-copy">
+        <h1>Making every<br>day <em>better.</em></h1>
+        <p>Software for the people who ship applications, serve customers and keep businesses running.</p>
+        <a class="button" href="#products">Explore our products <span aria-hidden="true">↓</span></a>
+      </div>
+    </section>
+    <section id="products" class="wrap">
+      <h2>Our flagship products<span>.</span></h2>
+      <div class="cards">
+        <article class="cloud">
+          <div class="print" aria-hidden="true"><div class="sheet"></div><div class="sheet"></div><div class="sheet"></div></div>
+          <div class="detail"><small>Upcoming</small><h3>suvacloud</h3>
+          <p>Build, provision and ship applications in your own cloud with SuvaStack, SuvaInfra and SuvaShip.</p>
+          <a href="https://github.com/suvacloud">Explore on GitHub ↗</a></div>
+        </article>
+        <article class="scale">
+          <div class="print" aria-hidden="true"><img src="suvascale.svg" width="112" height="112" alt=""></div>
+          <div class="detail"><small>In progress</small><h3>suvascale</h3>
+          <p>AI agents for service teams. Answer enquiries, follow up with leads and help customers book their next visit.</p></div>
+        </article>
+        <article class="book">
+          <div class="print" aria-hidden="true"><div class="cover"><i></i></div></div>
+          <div class="detail"><small>Upcoming</small><h3>suvabook</h3>
+          <p>A clearer view of your books, so you can see where your business stands.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="brand" href="./" aria-label="Suvara home"><img src="sunrise.svg" alt="">suvāra</a><a href="https://github.com/suvarahq">Suvara on GitHub ↗</a></footer>
+  <script src="dawn.js"></script>
+</body>
+</html>

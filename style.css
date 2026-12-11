@@ -1,39 +1,52 @@
-:root { color-scheme:light; --ink:#07504d; --paper:#faf9f3; --line:#cbd6cb; font-family:Inter,"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:var(--paper) }
+:root { color-scheme:light; --ink:#073f3c; --paper:#faf7ee; --rule:#d6dbcb; font-family:Inter,"Helvetica Neue",Arial,sans-serif; color:var(--ink); background:var(--paper) }
 * { box-sizing:border-box }
 body { margin:0 }
-header,main,footer { width:min(1200px,90%); margin:auto }
-header,nav,.brand,footer { display:flex; align-items:center }
-header,footer { justify-content:space-between; padding:22px 0; border-bottom:1px solid var(--line) }
-.brand { gap:10px; font-size:30px; font-weight:650; letter-spacing:-1.8px }
-.brand img { width:40px }
+.wrap { width:min(1280px,88%); margin-inline:auto }
+header,footer,nav,.brand { display:flex; align-items:center }
+header,footer { justify-content:space-between; padding-block:20px }
+.brand { gap:9px; font-size:31px; font-weight:650; letter-spacing:-2px }
+.brand img { width:38px }
 nav { gap:28px }
 a { color:inherit; text-underline-offset:4px }
-header a,.button { text-decoration:none }
+header a,.brand,.button { text-decoration:none }
 nav a:hover,.button:hover { text-decoration:underline }
-a:focus-visible { outline:3px solid #a86205; outline-offset:4px }
-.hero { display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:5%; padding:clamp(44px,6vw,96px) 0 }
-h1,h2 { font-family:"Iowan Old Style",Baskerville,Georgia,serif; font-weight:400; margin:0; letter-spacing:-.055em }
-h1 { font-size:clamp(60px,7.2vw,112px); line-height:.99 }
-h1 em { color:#147a70 }
-p { line-height:1.58; color:#415d56; margin:16px 0 }
-.hero p { font-size:clamp(17px,1.55vw,22px); max-width:28em; margin:24px 0 }
-.button { display:inline-flex; gap:24px; border-radius:30px; background:var(--ink); color:white; padding:15px 22px }
-.landscape { aspect-ratio:1.26; overflow:hidden; position:relative; border-radius:48% 48% 4px 4px; background:linear-gradient(#e7eedb,#fff0ca 70%); isolation:isolate }
-.landscape img { position:absolute; width:39%; left:30.5%; top:21% }
-.orbit { width:74%; aspect-ratio:1; border:1px solid #d0d6ab; border-radius:50%; position:absolute; left:13%; top:1%; box-shadow:0 0 0 26px #fff4 }
-.hill { position:absolute; width:135%; height:53%; border-radius:50% 60% 0 0; background:repeating-radial-gradient(ellipse at 50% 135%,transparent 0 12px,#fff2 13px,transparent 14px),#73a699 }
-.far { bottom:-16%; left:5%; transform:rotate(-17deg) }
-.near { bottom:-29%; left:-42%; transform:rotate(14deg); background-color:#11615a }
-#products { padding:36px 0 64px; border-top:1px solid var(--line) }
-h2 { font-size:clamp(38px,4vw,60px); margin-bottom:24px }
-.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:14px }
-article { background:#ecf1e9; padding:28px; border-radius:12px }
-article:nth-child(2) { background:#fbefd9 }
-article:nth-child(3) { background:#e7eff0 }
-h3 { font-size:26px; margin:18px 0 0; letter-spacing:-1px }
-article a,small { display:block; margin-top:16px }
-.glyph { height:38px; font-size:38px; line-height:1 }
-.product-mark { display:block }
-footer { border-top:1px solid var(--line); border-bottom:0 }
-footer span { font-size:24px; letter-spacing:-1px }
-@media(max-width:740px) { .hero,.cards { grid-template-columns:1fr } .hero { gap:32px } .landscape { aspect-ratio:1.65 } nav { gap:16px } article { padding:24px } }
+a:focus-visible { outline:3px solid #a45d00; outline-offset:5px }
+.skip { position:absolute; left:12px; top:-100px; z-index:3; padding:12px; background:white }
+.skip:focus { top:8px }
+.hero { position:relative; isolation:isolate; overflow:hidden; background:linear-gradient(110deg,#faf7ee 28%,#fff0bd); border-block:1px solid var(--rule) }
+#dawn { position:absolute; inset:0; width:100%; height:100%; z-index:-1 }
+.hero-copy { padding-block:clamp(54px,6vw,95px) clamp(110px,10vw,175px) }
+h1,h2 { font-family:"Iowan Old Style",Baskerville,Georgia,serif; font-weight:400; letter-spacing:-.06em; margin:0 }
+h1 { font-size:clamp(74px,8vw,132px); line-height:.9 }
+h1 em { color:#117269 }
+.hero p { max-width:360px; margin:23px 0; font-size:18px; line-height:1.5 }
+.button { display:inline-flex; align-items:center; gap:22px; background:var(--ink); color:white; border-radius:50px; padding:13px 17px 13px 22px }
+.button span { font-size:20px }
+#products { padding-block:clamp(44px,5vw,76px) }
+h2 { font-size:clamp(42px,4.2vw,68px); margin-bottom:27px }
+h2 span { color:#b76e00 }
+.cards { display:grid; grid-template-columns:repeat(3,1fr); gap:clamp(14px,2vw,32px) }
+article { border:1px solid var(--rule); border-radius:6px; overflow:hidden; background:#fffcf5 }
+.detail { padding:22px 24px 26px }
+small { font-size:12px; font-weight:600; display:inline-flex; align-items:center; gap:7px }
+small::before { content:""; width:7px; height:7px; border:1px solid currentColor; border-radius:50% }
+.scale small::before { background:#df9a25; border-color:#915908 }
+h3 { font-size:clamp(27px,2.5vw,40px); letter-spacing:-.065em; margin:9px 0 }
+article p { line-height:1.55; color:#405853; margin:0 }
+article a { display:inline-block; margin-top:15px }
+.print { height:146px; position:relative; display:grid; place-items:center; overflow:hidden; isolation:isolate }
+.cloud .print { background:repeating-linear-gradient(30deg,transparent 0 17px,#9fc6a91f 18px 19px),#154f4d }
+.sheet { position:absolute; width:85px; height:85px; transform:rotate(-30deg) skew(28deg); background:#478983; border:2px solid #bfdbbd; box-shadow:0 4px #093d3a }
+.sheet:first-child { margin-top:37px }
+.sheet:nth-child(2) { margin-top:6px }
+.sheet:last-child { margin-top:-25px; background:repeating-linear-gradient(90deg,#95c8aa 0 14px,#6ea790 15px 16px) }
+.scale .print { background:repeating-radial-gradient(circle at 50% 95%,transparent 0 20px,#c69e4842 21px 22px),#fae7b8 }
+.book .print { background:repeating-linear-gradient(0deg,transparent 0 15px,#627f6e26 16px 17px),#d3dfcc }
+.cover { position:relative; width:88px; height:106px; border-radius:3px 7px 7px 3px; transform:rotate(14deg) skewY(-6deg); background:linear-gradient(90deg,#115751 13%,#47857b 14%,#236a61 17%); box-shadow:2px 3px #ede7cf,3px 5px #446453,4px 7px #eee8d3,5px 9px #42644f }
+.cover i { position:absolute; left:29px; top:27px; width:40px; height:15px; border-block:2px solid #f2c664 }
+footer { border-top:1px solid var(--rule) }
+@media(max-width:760px) {
+  .wrap { width:89% } nav { gap:18px } .cards { grid-template-columns:1fr }
+  .hero-copy { padding-block:42px 170px } h1 { font-size:clamp(60px,13vw,90px) }
+  .hero p { max-width:330px; font-size:16px } .print { height:150px }
+}
