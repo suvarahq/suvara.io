@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="144" viewBox="0 0 780 144"><title>suvarabooks</title><g transform="translate(2 8.4) scale(.727)"><g stroke="#F5AE25" stroke-width="6" stroke-linecap="round"><path d="M90 8 V21 M52 20 L61 32 M128 20 L119 32 M27 49 L42 55 M153 49 L138 55"/></g>
+        <path d="M43 100 A47 47 0 0 1 137 100 Z" fill="#F5AE25"/>
+        <path d="M67 72 Q90 96 113 72" fill="none" stroke="#07504D" stroke-width="5" stroke-linecap="round"/>
+<path fill="#4936A4" d="M148 105H39a15 15 0 0 0 0 30h109a4 4 0 0 0 0-8H40a7 7 0 0 1 0-14h108a4 4 0 0 0 0-8"/>
+<path fill="#00615A" d="M32 140h109a15 15 0 0 1 0 30H32a4 4 0 0 1 0-8h108a7 7 0 0 0 0-14H32a4 4 0 0 1 0-8"/>
+<path d="M43 120h94" stroke="#4936A4" stroke-linecap="round" stroke-width="3"/>
+<path d="M43 155h94" stroke="#00615A" stroke-linecap="round" stroke-width="3"/></g><text transform="translate(0 0)" x="129" y="113" font-family="Arial,sans-serif" font-weight="bold" font-size="117" letter-spacing="-4" fill="#4936A4" textLength="629" lengthAdjust="spacingAndGlyphs">suvara<tspan fill="#00615A">books</tspan></text></svg>

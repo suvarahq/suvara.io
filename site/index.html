@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Suvara — SuvaraBooks and SuvaraGrow</title>
+<meta name="description" content="Match receipts and close monthly books with SuvaraBooks. Turn enquiries into confirmed appointments with SuvaraGrow.">
+<link rel="canonical" href="https://suvara.io/">
+<link rel="icon" href="sunrise.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header><nav>
+<a class="brand" href="#top"><img src="sunrise.svg" alt=""><span>suvara</span></a>
+<a href="/books/">SuvaraBooks</a><a href="/grow/">SuvaraGrow</a>
+<a class="about-link" href="#why">About us</a>
+<a class="primary" href="#products">Try the demos ↓</a>
+</nav></header>
+<main>
+<section class="hero">
+<h1>Making every day <span>better.<svg viewBox="0 0 420 30" aria-hidden="true"><path d="M7 24Q190 -4 413 17" fill="none" stroke="#ffb626" stroke-width="11" stroke-linecap="round"/></svg></span></h1>
+<p>Close the month with your accountant. Turn customer enquiries into bookings. Meet the two products from Suvara.</p>
+<div class="actions"><a class="primary" href="/books/">Explore SuvaraBooks →</a><a href="/grow/">Explore SuvaraGrow →</a></div>
+</section>
+<section id="products" aria-label="Interactive product demos">
+<article id="books">
+<h2><a href="/books/"><img src="books.svg" alt="SuvaraBooks"></a></h2>
+<p>CA firms and clients match receipts to payments, resolve questions and close the month together.</p>
+<div class="sample">
+<h3>Receipt review <small>Sample</small></h3>
+<div class="entry"><strong>Office supplies</strong><b>₹2,450</b></div>
+<div class="entry"><span>Bank payment · 12 Dec</span><b>₹2,450</b></div>
+<p role="status" data-result="Receipt matched. Ready for your accountant to review.">Does this receipt match the payment?</p>
+<button class="primary">Match receipt ✓</button>
+</div>
+</article>
+<article id="grow">
+<h2><a href="/grow/"><img src="grow.svg" alt="SuvaraGrow"></a></h2>
+<p>An AI front desk answers calls and WhatsApp messages, finds available times and confirms appointments.</p>
+<div class="sample">
+<h3>Booking request <small>Sample</small></h3>
+<div class="entry"><strong>“Can I come in tomorrow morning?”</strong></div>
+<div class="entry"><span>Available slot</span><b>10:30 am</b></div>
+<p role="status" data-result="Booked for tomorrow at 10:30 am. The slot is now reserved.">Confirm this time for the customer?</p>
+<button class="primary">Confirm appointment ✓</button>
+</div>
+</article>
+</section>
+<section id="why" class="story">
+<p class="label">Why Suvara</p>
+<h2>Running a business is hard enough.</h2>
+<p>Too much of the working day disappears into chasing receipts, following up with customers and keeping information organised. We believe technology should give that time back.</p>
+</section>
+<section id="mission" class="story">
+<div>
+<p class="label">Our mission</p>
+<h2>Give people more time for the work that matters.</h2>
+<p>We build simple, intelligent software that makes everyday business tasks easier, more reliable and less demanding.</p>
+</div>
+<img src="morning.svg" alt="The smiling Suvara sun rising over rolling hills and a winding river." width="600" height="420">
+</section>
+<section id="values" class="story">
+<p class="label">Our values</p>
+<h2>How we build</h2>
+<dl>
+<dt>Simplicity first</dt><dd>Make complex things feel effortless.</dd>
+<dt>People at the centre</dt><dd>Build around how people actually work.</dd>
+<dt>Trust by design</dt><dd>Respect privacy, ownership and control.</dd>
+<dt>Intelligence with purpose</dt><dd>Use AI where it makes a meaningful difference.</dd>
+<dt>Better every day</dt><dd>Listen, learn and continuously improve.</dd>
+</dl>
+</section>
+</main>
+<footer>
+<a class="brand" href="#top"><img src="sunrise.svg" alt=""><span>suvara</span></a>
+<div><strong>Products</strong><a href="/books/">SuvaraBooks</a><a href="/grow/">SuvaraGrow</a></div>
+<div><strong>Company</strong><a href="#why">Why Suvara</a><a href="#mission">Our mission</a><a href="#values">Our values</a></div>
+<div><strong>Connect</strong><a href="https://github.com/suvarahq">GitHub ↗</a></div>
+</footer>
+<script>
+for (const button of document.querySelectorAll('button')) {
+  const status = button.previousElementSibling
+  const prompt = status.textContent
+  const label = button.textContent
+  button.onclick = () => {
+    const done = button.parentElement.classList.toggle('done')
+    status.textContent = done ? status.dataset.result : prompt
+    button.textContent = done ? 'Reset demo ↺' : label
+  }
+}
+</script>
+</body>
+</html>
